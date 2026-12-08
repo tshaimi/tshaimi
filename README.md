@@ -20,7 +20,7 @@ The source is kept private because it is a live product connected to users' acco
 
 | Project | What it shows | Result |
 |---|---|---|
-| [federal-contract-scoring](https://github.com/tshaimi/federal-contract-scoring) | Client project (technical lead): market analysis of 150 federal awards + win-scoring models | Traced a "perfect" 100% model to leakage from synthetic negatives |
+| [federal-contract-scoring](https://github.com/tshaimi/federal-contract-scoring) | Team client project (3 students): market analysis of 150 federal awards + win-scoring models | Showed that a "perfect" 100% model was caused by leakage from synthetic negatives |
 | [food-image-classifier](https://github.com/tshaimi/food-image-classifier) | CNN from scratch vs. MobileNetV2 transfer learning (TensorFlow) on a 225-image dataset | 47% to **88%** test accuracy |
 | [westeros-survival-analysis](https://github.com/tshaimi/westeros-survival-analysis) | K-means archetypes + Kaplan-Meier and Cox proportional hazards (lifelines) on 2,016 characters | Each extra battle raises death hazard 1.09x; C-index 0.63 |
 | [household-poverty-classification](https://github.com/tshaimi/household-poverty-classification) | 3 feature-selection methods, 8 tuned classifiers, and a check for household-level leakage | Gradient boosting F1 0.95, ROC AUC 0.98 |
