@@ -14,7 +14,7 @@ Live private beta: [astrovision.app](https://astrovision.app)
 - Deployed in production: Dockerized backend on Railway, web app on Vercel
 - User-tested with 7 testers; their failures (false task-completion reports, entity-resolution errors, context-window limits) led to a human-in-the-loop approval step before irreversible actions
 
-The source is kept private because it is a live product connected to users' accounts. I am happy to walk through the code on request.
+The source is kept private because it is a live product connected to users' accounts.
 
 ## Machine learning projects
 
