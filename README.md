@@ -20,15 +20,15 @@ The source is kept private because it is a live product connected to users' acco
 
 | Project | What it shows | Result |
 |---|---|---|
+| [federal-contract-scoring](https://github.com/tshaimi/federal-contract-scoring) | Client project (technical lead): market analysis of 150 federal awards + win-scoring models | Traced a "perfect" 100% model to leakage from synthetic negatives |
 | [food-image-classifier](https://github.com/tshaimi/food-image-classifier) | CNN from scratch vs. MobileNetV2 transfer learning (TensorFlow) on a 225-image dataset | 47% to **88%** test accuracy |
 | [westeros-survival-analysis](https://github.com/tshaimi/westeros-survival-analysis) | K-means archetypes + Kaplan-Meier and Cox proportional hazards (lifelines) on 2,016 characters | Each extra battle raises death hazard 1.09x; C-index 0.63 |
 | [household-poverty-classification](https://github.com/tshaimi/household-poverty-classification) | 3 feature-selection methods, 8 tuned classifiers, and a check for household-level leakage | Gradient boosting F1 0.95, ROC AUC 0.98 |
-| [cat-breed-cnn](https://github.com/tshaimi/cat-breed-cnn) | CNN written from scratch in PyTorch on 12 cat breeds, with a custom dataset wrapper and hyperparameter comparison | 2x chance; documents why from-scratch CNNs struggle on small data |
-
-Also: a government contract scoring model for an AI consulting firm (client project, technical lead), where I traced near-perfect accuracy to data leakage from synthetic negative samples; hotel daily-rate prediction on 119,390 bookings; and Airbnb pricing on 100,000+ Paris listings.
+| [hotel-adr-prediction](https://github.com/tshaimi/hotel-adr-prediction) | Daily-rate prediction on 119,390 bookings: 3 feature-selection methods, 5 regression models | Random forest R² 0.88 |
+| [cat-breed-cnn](https://github.com/tshaimi/cat-breed-cnn) | CNN written from scratch in PyTorch on 12 cat breeds, with a custom dataset wrapper | 2x chance; shows why from-scratch CNNs struggle on small data |
 
 ## Tools
-Python (pandas, scikit-learn, XGBoost, PyTorch, TensorFlow) · SQL · TypeScript / Node.js · Anthropic API · PostgreSQL / pgvector · Docker · Vercel · Railway
+Python (pandas, scikit-learn, XGBoost, PyTorch, TensorFlow, lifelines) · SQL · TypeScript / Node.js · Anthropic API · PostgreSQL / pgvector · Docker · Vercel · Railway
 
 ## Contact
 tahashaimi05@gmail.com
