@@ -12,7 +12,7 @@ Live private beta: [astrovision.app](https://astrovision.app)
 - Long-term memory and knowledge-base retrieval (RAG) with vector embeddings in Supabase PostgreSQL (pgvector), plus a voice agent
 - Deployed in production: Dockerized backend on Railway, web app on Vercel
 - User-tested with 7 testers; their failures (false task-completion reports, entity-resolution errors, context-window limits) led to a human-in-the-loop approval step before irreversible actions
-- Guided by a PhD researcher in AI
+- In an open research group (anyone can join), advised by Iyad Ait Hou
 
 The source is kept private because it is a live product connected to users' accounts. I am happy to walk through the code on request.
 
